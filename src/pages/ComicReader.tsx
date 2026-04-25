@@ -14,6 +14,7 @@ const pages = [
   '/assets/page4.png',
   '/assets/page5.png',
   '/assets/page6.png',
+  '/assets/page7.png',
 ];
 
 type FlipDir = 'next' | 'prev';
